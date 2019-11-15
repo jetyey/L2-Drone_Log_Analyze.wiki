@@ -51,15 +51,15 @@ Visualisation des résultats
 
 ### Functionality
 
-Lecture:
+Lecture:  
 * The user chooses the type of log file he wants to analyze between Pixhaxk 2 and ArduCopter v3
 * The user will need to click on the "Choose file" button choose what log file he wants to analyze  
 
-Analysis:
-*We used C language and Python to construct our executable with the libraries cJSON and Twisted. "*Drone Log Analyser*":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze   
+Analysis:  
+* We used C language and Python to construct our executable with the libraries cJSON and Twisted. "*Drone Log Analyser*":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze   
 
-Display:
-*The user may choose to display a graph of his choice or display all graphs analyzed. The user also has the possibility to download a text file containing all errors detected by our application.
+Display:  
+* The user may choose to display a graph of his choice or display all graphs analyzed. The user also has the possibility to download a text file containing all errors detected by our application.
 
 ### Objectives
 
