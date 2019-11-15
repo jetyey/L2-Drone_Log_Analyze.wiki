@@ -15,13 +15,13 @@ enregistrements datés et classés par ordre chronologique, ces derniers permett
 
 ### Fonctionnalité
 
-|*Lecture*
-L'utilisateur doit choisir le type de log qu'il voudrait analyser, nous proposons Pixhaxk 2 et ArduCopter v3.
-L'utilisateur doit ensuite appuyer le bouton "Choose file" et choisir le log file qu'il voudrait analyser. |!Select1.jpg!|!Select2.jpg!|
-|*Analyse*
-Pour l'analyse, nous avons coder le programme en langage C et Python avec les bibliothèques cJSON et Twisted. |\2. "*Drone Log Analyser*":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze|
-|*Affichage*
-Grâce au menu, l'utilisateur peut choisir d'afficher un graph particulier ou tous les graphes. Il peut également télécharger un fichier texte qui contiendra tous les erreurs détectées.
+Lecture:
+* L'utilisateur doit choisir le type de log qu'il voudrait analyser, nous proposons Pixhaxk 2 et ArduCopter v3.
+* L'utilisateur doit ensuite appuyer le bouton "Choose file" et choisir le log file qu'il voudrait analyser. 
+Analyse:
+* Pour l'analyse, nous avons coder le programme en langage C et Python avec les bibliothèques cJSON et Twisted. Drone Log Analyser":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze
+Affichage:
+* Grâce au menu, l'utilisateur peut choisir d'afficher un graph particulier ou tous les graphes. Il peut également télécharger un fichier texte qui contiendra tous les erreurs détectées.
 
 ### Objectifs
 
@@ -45,17 +45,17 @@ Visualisation des résultats
 
 ### Project Description
 
-|"Drones":https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle based on the Pixhawk flight controller record all measurements in "log files":https://en.wikipedia.org/wiki/Logfile called &quot;dataflash&quot; log files. Dataflash log files are recorded in the onboard memory and can be downloaded after the flight. These log files include the drone configuration parameters and several time series corresponding to the Inertial Measurement Unit (IMU), compass, barometer, GPS, and other measurements. 
-These parameters will be used to identify problems that occurred during the flight. The log files that will be used come from a "quadcopter":https://en.wikipedia.org/wiki/Quadcopter drone like "Ardupilot":http://ardupilot.org/. 
+"Drones":https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle based on the Pixhawk flight controller record all measurements in "log files":https://en.wikipedia.org/wiki/Logfile called &quot;dataflash&quot; log files. Dataflash log files are recorded in the onboard memory and can be downloaded after the flight. These log files include the drone configuration parameters and several time series corresponding to the Inertial Measurement Unit (IMU), compass, barometer, GPS, and other measurements. These parameters will be used to identify problems that occurred during the flight. The log files that will be used come from a "quadcopter":https://en.wikipedia.org/wiki/Quadcopter drone like "Ardupilot":http://ardupilot.org/. 
 
 ### Functionality
 
-|*Lecture*
- |!Select1.jpg!|!Select2.jpg!|
-|*Analyse*
-We used C language and Python to construct our executable with the libraries cJSON and Twisted. |\2. "*Drone Log Analyser*":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze|
-|*Display*
-The user may choose to display a graph of his choice or dispaly all graphs analyzed. The user also have the possibility to download a text file containing all errors detected by our application.|!Menu1.jpg!|!Download.jpg!|
+Lecture
+* The user chooses the type of log file he wants to analyze between Pixhaxk 2 and ArduCopter v3
+* The user will need to click on the "Choose file" button choose what log file he wants to analyze
+Analyze
+*We used C language and Python to construct our executable with the libraries cJSON and Twisted. |\2. "*Drone Log Analyser*":https://github.com/projectl2s2/Project_L2S2-Drone_Log_Analyze|
+Display
+*The user may choose to display a graph of his choice or display all graphs analyzed. The user also has the possibility to download a text file containing all errors detected by our application.|!Menu1.jpg!|!Download.jpg!|
 
 ### Objectives
 
