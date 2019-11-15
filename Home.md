@@ -33,7 +33,8 @@ Analyse de fichiers
 * Importation de fichiers log sous format texte.
 * Lecture du fichier et tris des différents paramètres lus et nécessaires au calcules de défaillances.
 * Calcule des erreurs.
-* Tris des différentes erreurs détectées  
+* Tris des différentes erreurs détectées 
+ 
 Visualisation des résultats  
 * Afficher les valeurs concernées, en se focalisant sur les données étonnées (défaillances).
 
@@ -68,5 +69,6 @@ File analysis
 * Reading the file and then sorting various parameters which are necessary to calculate errors.
 * Calculates errors.
 * Sorting different errors detected  
+
 Viewing results  
 * Display the relevant values, focusing on astonished data (failures).
